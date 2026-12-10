@@ -1,4 +1,4 @@
-<p align="center"><img src="https://palworld-game.com/wp-content/uploads/2024/01/logo.png" height="180"/>
+<p align="center"><img src="assets/banner.svg" alt="Palworld Crash Fix for the Xbox Game Pass version" width="100%"/></p>
 <p align="center">
   <img alt="windows" src="https://img.shields.io/badge/Windows-blue.svg?style=flat-square&logo=windows&logoColor=white" />
   <img alt="release" src="https://img.shields.io/badge/version-1.0-green.svg?style=flat-square" />
